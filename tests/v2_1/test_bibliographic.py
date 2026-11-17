@@ -80,6 +80,19 @@ def test_newspaper_sidecar():
     assert sidecar["Dynamic"]["dc_identifier_localid"] == "CHATBLANC_2022_001"
 
 
+def test_sidecar_batch_id(sip: sippy.SIP):
+    sip.entity.local_identifier.append(
+        sippy.LocalIdentifier(
+            value="BMXMJPGB01",
+            type="https://data.hetarchief.be/ns/object/batch",
+        )
+    )
+
+    sidecar = create_mh_sidecar_data(sip)
+
+    assert ("batch", "BMXMJPGB01") in sidecar["Dynamic"]["dc_identifier_localids"]
+
+
 def render_mets(sip: sippy.SIP) -> ElementTree.Element:
     mets_data = create_mh_mets_data(sip, "abcdefghij", "Tape", "25.1")
     return ElementTree.fromstring(get_jinja_template().render(mets_data))
