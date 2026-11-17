@@ -79,3 +79,26 @@
   </mets:mdWrap>
 </mets:dmdSec>
 {%- endfor %}
+{%- for page in pages %}
+<mets:dmdSec ID="{{ page.dmd_id }}">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/{{ mh_sidecar_version }}/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/{{ mh_sidecar_version }}/mhs/" version="{{ mh_sidecar_version }}">
+        <mhs:Administrative>
+          <mh:ExternalId>{{ page.external_id }}</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>{{ page.title }}</mh:Title>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>{{ page.title }}</dc_title>
+          <PID>{{ pid }}</PID>
+          <CP_id>{{ cp_id }}</CP_id>
+          <sp_name>{{ sp_name }}</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+{%- endfor %}

@@ -13,6 +13,7 @@ from app.profile_url import parse_profile_url
 from app.v2_1.langstrings import get_nl_string
 
 from . import profiles
+from .pages import get_page_orders
 
 
 def get_target_mh_entity_record_type(sip: sippy.SIP) -> str:
@@ -22,7 +23,20 @@ def get_target_mh_entity_record_type(sip: sippy.SIP) -> str:
     if sip.entity.type == sippy.EntityClass.video:
         return "basic"
     profile, _ = parse_profile_url(sip)
+    if profile == "bibliographic":
+        return get_bibliographic_record_type(sip)
     return profile
+
+
+def get_bibliographic_record_type(sip: sippy.SIP) -> str:
+    """
+    Mapping between the class of the IE and the MediaHaven record type.
+    """
+    if sip.entity.type == sippy.EntityClass.newspaper_edition:
+        return "newspaper"
+    raise ValueError(
+        f"No MediaHaven record type for a bibliographic SIP of type '{sip.entity.type}'"
+    )
 
 
 def create_mh_sidecar_data(sip: sippy.SIP) -> dict:
@@ -70,13 +84,8 @@ def create_mh_mets_data(
     sip_profile, _ = parse_profile_url(sip)
     entity_record_type = get_target_mh_entity_record_type(sip)
 
-    # base.jinja has no struct map for it yet, so the METS would have none.
-    # The newspaper ETL needs a Newspaper record with NewspaperPage children,
-    # and how MediaHaven derives those from the METS is still to be decided.
-    if entity_record_type == "bibliographic":
-        raise NotImplementedError(
-            "MediaHaven METS for the bibliographic profile: no struct map yet"
-        )
+    # A newspaper's files are grouped per page
+    page_orders = get_page_orders(sip) if entity_record_type == "newspaper" else {}
 
     files = []
 
@@ -121,8 +130,14 @@ def create_mh_mets_data(
                     "pid": pid,
                     "cp_id": sip.entity.maintainer.identifier,
                     "sp_name": "sipin",
+                    #
+                    # struct map
+                    "page": page_orders.get(file_path.resolve()),
                 }
             )
+
+    dc_title = get_nl_string(sip.entity.name)
+    pages = get_pages(files, pid, dc_title)
 
     sidecar = create_mh_sidecar_data(sip)
 
@@ -134,8 +149,9 @@ def create_mh_mets_data(
         "entity_record_type": entity_record_type,
         "pid": pid,
         "files": files,
+        "pages": pages,
         "ie": sip.entity,
-        "dc_title": get_nl_string(sip.entity.name),
+        "dc_title": dc_title,
         "cp": get_nl_string(sip.entity.maintainer.pref_label),
         "cp_id": sip.entity.maintainer.identifier,
         "sp_name": "sipin",
@@ -145,6 +161,24 @@ def create_mh_mets_data(
         "mets_archive_location": essence_archive_location,
         "sidecar": sidecar,
     }
+
+
+def get_pages(files: list[dict[str, Any]], pid: str, title: str) -> list[dict]:
+    """
+    The NewspaperPage records, in page order, each with the files of that page.
+    A page's external ID is the PID concatenated with the page number.
+    """
+    orders = sorted({file["page"] for file in files if file["page"] is not None})
+    return [
+        {
+            "order": order,
+            "dmd_id": f"DMDID-NEWSPAPER-PAGE-{order}",
+            "external_id": f"{pid}_{order:04d}",
+            "title": f"{title} - Pagina {order}",
+            "files": [file for file in files if file["page"] == order],
+        }
+        for order in orders
+    ]
 
 
 def is_collateral(profile: str, file: sippy.File) -> bool:
