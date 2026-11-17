@@ -40,10 +40,18 @@ def sip(request) -> sippy.SIP:
     return load_sip(request.param)
 
 
-def test_sidecar_type_viaa(sip: sippy.SIP):
+def test_sidecar_type_of_resource(sip: sippy.SIP):
     sidecar = create_mh_sidecar_data(sip)
 
-    assert sidecar["Dynamic"]["type_viaa"] == "newspaper"
+    assert sidecar["Dynamic"]["text_type"] == "Printed"
+    assert sidecar["Dynamic"]["type_viaa"] == "paper"
+
+
+def test_sidecar_rejects_other_types_of_resource(sip: sippy.SIP):
+    sip.entity.type = sippy.EntityClass.image
+
+    with pytest.raises(ValueError, match="No MediaHaven text_type"):
+        create_mh_sidecar_data(sip)
 
 
 def test_sidecar_keeps_common_fields(sip: sippy.SIP):
