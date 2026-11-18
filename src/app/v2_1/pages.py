@@ -12,6 +12,7 @@ move to SIP.py so that balance is restored to the universe. 🙏
 """
 
 from pathlib import Path
+from urllib.parse import unquote
 from xml.etree import ElementTree
 
 import sippy
@@ -83,6 +84,7 @@ def get_representation_page_orders(representation_dir: Path) -> dict[Path, int]:
                     f"unknown FILEID '{file_id}'."
                 )
             for href in hrefs_by_id[file_id]:
-                page_orders[(representation_dir / href).resolve()] = int(order)
+                path = representation_dir / unquote(href)
+                page_orders[path.resolve()] = int(order)
 
     return page_orders
