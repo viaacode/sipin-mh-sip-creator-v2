@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:premis="http://www.loc.gov/premis/v3"
+  xmlns:revtmd="http://nwtssite.nwts.nara/schema/" xmlns:viaa="http://viaa.be"
+  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd
+                      http://nwtssite.nwts.nara/schema/ http://www.archives.gov/preservation/products/reVTMD.xsd
+                      info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/premis.xsd">
+  
+  <mets:metsHdr CREATEDATE="2025-01-01T12:00:00">
+  <mets:agent ROLE="CUSTODIAN" TYPE="ORGANIZATION">
+    <mets:name>meemoo</mets:name>
+  </mets:agent>
+</mets:metsHdr>
+  <mets:dmdSec ID="DMDID-BASIC" CREATED="2025-01-01T12:00:00" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Felis Catus Flamens sitting on a cat tree</mh:Title>
+          <mh:Description>Description</mh:Description>        
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>Felis Catus Flamens sitting on a cat tree</dc_title>
+          <dc_description>Description</dc_description>
+          <dc_description_lang>Description</dc_description_lang>
+          <dcterms_created>XXXX-XX-XX</dcterms_created>
+          <dc_subjects>
+            <Trefwoord>Cat</Trefwoord>
+            <Trefwoord>Felis Catus Flamens</Trefwoord>
+            <Trefwoord>Cat tree</Trefwoord>
+          </dc_subjects>
+          <dc_rights_licenses>
+            <multiselect>VIAA-ONDERWIJS</multiselect>
+            <multiselect>VIAA-ONDERZOEK</multiselect>
+            <multiselect>VIAA-INTRA_CP-CONTENT</multiselect>
+            <multiselect>VIAA-INTRA_CP-METADATA-ALL</multiselect>
+            <multiselect>VIAA-PUBLIEK-METADATA-LTD</multiselect>
+            <multiselect>BEZOEKERTOOL-CONTENT</multiselect>
+            <multiselect>BEZOEKERTOOL-METADATA-ALL</multiselect>
+          </dc_rights_licenses>
+          <ContentCategory>Photographs – Digital</ContentCategory>
+          <dc_title>Felis Catus Flamens sitting on a cat tree</dc_title>
+          <PID>snapshot01</PID>
+          <CP>meemoo</CP>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+          <sp_id>OR-m30wc4t</sp_id>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BASIC-METS" CREATED="2023-11-20T21:44:28" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_mets</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>snapshot01_mets</mh:Title>
+        </mhs:Descriptive>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BASIC-REPRESENTATION-0-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>D523F963.jpg</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+  <mets:amdSec ID="EVENTS">
+</mets:amdSec>
+  <mets:fileSec>
+  <mets:fileGrp USE="Original">
+    <mets:file ID="FILEID-BASIC-REPRESENTATION-0-0" CHECKSUM="18513a8d61c6f2cbaaeeedd754b01d6b" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/D523F963.jpg" LOCTYPE="URL" />
+    </mets:file>
+
+    <mets:file ID="FILEID-METS" USE="Disk">
+      <mets:FLocat xlink:href="mets.xml" LOCTYPE="URL" />
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+    <mets:structMap>
+  <mets:div TYPE="Basic" DMDID="DMDID-BASIC" >
+    <mets:div TYPE="Media" DMDID="DMDID-BASIC-METS">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-METS" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-BASIC-REPRESENTATION-0-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-BASIC-REPRESENTATION-0-0" />
+      </mets:div>
+    </mets:div>
+  </mets:div>
+</mets:structMap>
+</mets:mets>

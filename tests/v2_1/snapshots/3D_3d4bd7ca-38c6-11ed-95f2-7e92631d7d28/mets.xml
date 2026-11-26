@@ -1,0 +1,490 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:premis="http://www.loc.gov/premis/v3"
+  xmlns:revtmd="http://nwtssite.nwts.nara/schema/" xmlns:viaa="http://viaa.be"
+  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd
+                      http://nwtssite.nwts.nara/schema/ http://www.archives.gov/preservation/products/reVTMD.xsd
+                      info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/premis.xsd">
+  
+  <mets:metsHdr CREATEDATE="2025-01-01T12:00:00">
+  <mets:agent ROLE="CUSTODIAN" TYPE="ORGANIZATION">
+    <mets:name>meemoo</mets:name>
+  </mets:agent>
+</mets:metsHdr>
+  <mets:dmdSec ID="DMDID-MATERIAL-ARTWORK" CREATED="2025-01-01T12:00:00" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>De Romeinse wolvin met Romulus en Remus</mh:Title>
+          <mh:Description>onderdeel van de Van Herck collectie terracottabeelden</mh:Description>        
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>De Romeinse wolvin met Romulus en Remus</dc_title>
+          <dc_description>onderdeel van de Van Herck collectie terracottabeelden</dc_description>
+          <dc_description_lang>onderdeel van de Van Herck collectie terracottabeelden</dc_description_lang>
+          <dcterms_created>1701/1800</dcterms_created>
+          <dc_subjects>
+            <Trefwoord>topstukken</Trefwoord>
+            <Trefwoord>collectie Van Herck</Trefwoord>
+            <Trefwoord>terracotta</Trefwoord>
+            <Trefwoord>3D</Trefwoord>
+            <Trefwoord>scan</Trefwoord>
+            <Trefwoord>beeldhouwwerk</Trefwoord>
+          </dc_subjects>
+          <dc_identifier_localids>
+            <Topstuk_ID>213</Topstuk_ID>
+            <Inventarisnummer>IB00.008</Inventarisnummer>
+          </dc_identifier_localids>
+          <dc_titles>
+            <aflevering>...</aflevering>
+            <archief>...</archief>
+            <deelarchief>...</deelarchief>
+            <serie>...</serie>
+            <seizoen>...</seizoen>
+          </dc_titles>
+          <dc_creators>
+            <Auteur>Walter Pompe</Auteur>
+          </dc_creators>
+          <artmedium>terracotta</artmedium>
+          <artform>beeldhouwwerk</artform>
+          <dc_rights_comment>publiek domein</dc_rights_comment>
+          <dc_rights_licenses>
+            <multiselect>VIAA-ONDERWIJS</multiselect>
+            <multiselect>VIAA-ONDERZOEK</multiselect>
+            <multiselect>VIAA-INTRA_CP-CONTENT</multiselect>
+            <multiselect>VIAA-INTRA_CP-METADATA-ALL</multiselect>
+            <multiselect>VIAA-PUBLIEK-METADATA-LTD</multiselect>
+            <multiselect>BEZOEKERTOOL-CONTENT</multiselect>
+            <multiselect>BEZOEKERTOOL-METADATA-ALL</multiselect>
+          </dc_rights_licenses>
+          <dimensions>
+            <width_in_mm>220</width_in_mm>
+            <height_in_mm>116</height_in_mm>
+            <depth_in_mm>130</depth_in_mm>
+            <weight_in_kg>2.3</weight_in_kg>
+          </dimensions>
+          <digitization_date>2022-08-29</digitization_date>
+          <digitization_time>00:00:00</digitization_time>
+          <digitization_outcome>y</digitization_outcome>
+          <digitization_note>GIVE</digitization_note>
+          <qc_date>2022-08-31</qc_date>
+          <qc_outcome>y</qc_outcome>
+          <qc_note>opmerkingen ivm context die belangrijk zijn voor QC</qc_note>
+          <qc_by>De Logi &amp; Hoorne - Erfgo3D</qc_by>
+          <ContentCategory>Scanned 3D Objects (output from photogrammetry scanning)</ContentCategory>
+          <dc_title>De Romeinse wolvin met Romulus en Remus</dc_title>
+          <PID>snapshot01</PID>
+          <CP>meemoo</CP>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+          <sp_id>OR-m30wc4t</sp_id>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-METS" CREATED="2023-11-20T21:44:28" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_mets</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>snapshot01_mets</mh:Title>
+        </mhs:Descriptive>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_REF_OBJ.OBJ</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_REF_MTL.MTL</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_REF_BMP.BMP</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_VER_OBJ.OBJ</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_VER_MTL.MTL</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_VER_COLOR_BMP.BMP</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_2_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_OBJ.OBJ</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_2_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_MTL.MTL</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_2_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_TIFF_COLOR.TIFF</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_STL.STL</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+  <mets:amdSec ID="EVENTS">
+  <mets:digiprovMD ID="PREMIS-ID-uuid-7f16cfda-21ff-11ed-a277-7e92631d7d27">
+    <mets:mdWrap MDTYPE="PREMIS:EVENT">
+      <mets:xmlData>
+        <premis:event>
+          <premis:eventIdentifier>
+             <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
+             <premis:eventIdentifierValue>uuid-7f16cfda-21ff-11ed-a277-7e92631d7d27</premis:eventIdentifierValue>
+          </premis:eventIdentifier>
+          <premis:eventType>digitization</premis:eventType>
+          <premis:eventDateTime>2022-08-29T00:00:00Z</premis:eventDateTime>
+          <premis:eventDetailInformation>
+             <premis:eventDetail>GIVE</premis:eventDetail>
+          </premis:eventDetailInformation>
+          <premis:eventOutcomeInformation>
+            <premis:eventOutcome>success</premis:eventOutcome>
+          </premis:eventOutcomeInformation>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Implementer name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>De Logi &amp; Hoorne - Erfgo3D</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>implementer</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Executing program name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>bruikte verwerkingssoftware (=post-processing)</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>executing program</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Instrument name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>scanner A</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>instrument</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-e3aff200-237b-11ed-8d32-7e92631d7d28</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-7f16cfda-21ff-11ed-a277-7e92631d7d27</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-aa10c188-039b-4c9f-831c-c1f6079f92a4</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-f1a073c0-ebdd-40f6-b449-c2032e83e58a</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+        </premis:event>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+  <mets:digiprovMD ID="PREMIS-ID-uuid-e25b4530-4e40-11ee-bf71-7e92631d7d28">
+    <mets:mdWrap MDTYPE="PREMIS:EVENT">
+      <mets:xmlData>
+        <premis:event>
+          <premis:eventIdentifier>
+             <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
+             <premis:eventIdentifierValue>uuid-e25b4530-4e40-11ee-bf71-7e92631d7d28</premis:eventIdentifierValue>
+          </premis:eventIdentifier>
+          <premis:eventType>quality-control</premis:eventType>
+          <premis:eventDateTime>2022-08-31T00:00:00Z</premis:eventDateTime>
+          <premis:eventDetailInformation>
+             <premis:eventDetail>opmerkingen ivm context die belangrijk zijn voor QC</premis:eventDetail>
+          </premis:eventDetailInformation>
+          <premis:eventOutcomeInformation>
+            <premis:eventOutcome>success</premis:eventOutcome>
+          </premis:eventOutcomeInformation>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Implementer name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>De Logi &amp; Hoorne - Erfgo3D</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>implementer</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-e3aff200-237b-11ed-8d32-7e92631d7d28</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>source</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+        </premis:event>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+</mets:amdSec>
+  <mets:fileSec>
+  <mets:fileGrp USE="Original">
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" CHECKSUM="4294a768bcc39fb440fe99fa24fbbe7e" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_OBJ.OBJ" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-1" CHECKSUM="0b34b3ae80f60b1bbb4c1fdabb964341" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_MTL.MTL" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_BMP.BMP" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" CHECKSUM="fd3b61bc73eaa9be19bb088a05710355" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_OBJ.OBJ" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-1" CHECKSUM="c45757f7425a6d1c9edf6de1743cdaa2" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_MTL.MTL" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_COLOR_BMP.BMP" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" CHECKSUM="40e35538f39a4c773ded57e7a8e6ea5b" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_OBJ.OBJ" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-1" CHECKSUM="7bc619a09bc224db5c0a8afccd419845" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_MTL.MTL" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-2" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_TIFF_COLOR.TIFF" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" CHECKSUM="4c8924f09e85f7adf81b467612aaa408" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/qv3bz95m19_ARCH_STL.STL" LOCTYPE="URL" />
+    </mets:file>
+
+    <mets:file ID="FILEID-METS" USE="Disk">
+      <mets:FLocat xlink:href="mets.xml" LOCTYPE="URL" />
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+    <mets:structMap>
+  <mets:div TYPE="MaterialArtwork" DMDID="DMDID-MATERIAL-ARTWORK" ADMID="PREMIS-ID-uuid-7f16cfda-21ff-11ed-a277-7e92631d7d27 PREMIS-ID-uuid-e25b4530-4e40-11ee-bf71-7e92631d7d28">
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-METS">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-METS" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-1">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-1" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-2">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-2" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-1">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-1" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-2">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-2" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-1">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-1" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-2">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-2" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" />
+      </mets:div>
+    </mets:div>
+  </mets:div>
+</mets:structMap>
+</mets:mets>

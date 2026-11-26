@@ -1,0 +1,11 @@
+mets.xml
+representation_0/qv3bz95m19_REF_BMP.BMP
+representation_0/qv3bz95m19_REF_MTL.MTL
+representation_0/qv3bz95m19_REF_OBJ.OBJ
+representation_1/qv3bz95m19_VER_COLOR_BMP.BMP
+representation_1/qv3bz95m19_VER_MTL.MTL
+representation_1/qv3bz95m19_VER_OBJ.OBJ
+representation_2/qv3bz95m19_ARCH_MTL.MTL
+representation_2/qv3bz95m19_ARCH_OBJ.OBJ
+representation_2/qv3bz95m19_ARCH_TIFF_COLOR.TIFF
+representation_3/qv3bz95m19_ARCH_STL.STL
