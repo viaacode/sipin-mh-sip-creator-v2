@@ -112,47 +112,7 @@
           <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_REF_OBJ.OBJ</mh:OriginalFilename>
-        </mhs:Descriptive>
-        <mhs:Dynamic>
-          <PID>snapshot01</PID>
-          <CP_id>OR-w66976m</CP_id>
-          <sp_name>sipin</sp_name>
-        </mhs:Dynamic>
-      </mhs:Sidecar>
-    </mets:xmlData>
-  </mets:mdWrap>
-</mets:dmdSec>
-<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-1">
-  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
-    <mets:xmlData>
-      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
-        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
-        <mhs:Administrative>
-          <mh:ExternalId>snapshot01_0_1</mh:ExternalId>
-        </mhs:Administrative>
-        <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_REF_MTL.MTL</mh:OriginalFilename>
-        </mhs:Descriptive>
-        <mhs:Dynamic>
-          <PID>snapshot01</PID>
-          <CP_id>OR-w66976m</CP_id>
-          <sp_name>sipin</sp_name>
-        </mhs:Dynamic>
-      </mhs:Sidecar>
-    </mets:xmlData>
-  </mets:mdWrap>
-</mets:dmdSec>
-<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-2">
-  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
-    <mets:xmlData>
-      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
-        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
-        <mhs:Administrative>
-          <mh:ExternalId>snapshot01_0_2</mh:ExternalId>
-        </mhs:Administrative>
-        <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_REF_BMP.BMP</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_STL.STL</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -172,7 +132,7 @@
           <mh:ExternalId>snapshot01_1_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_VER_OBJ.OBJ</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_OBJ.OBJ</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -192,7 +152,7 @@
           <mh:ExternalId>snapshot01_1_1</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_VER_MTL.MTL</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_MTL.MTL</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -212,7 +172,7 @@
           <mh:ExternalId>snapshot01_1_2</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_VER_COLOR_BMP.BMP</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_ARCH_TIFF_COLOR.TIFF</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -232,7 +192,7 @@
           <mh:ExternalId>snapshot01_2_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_ARCH_OBJ.OBJ</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_VER_OBJ.OBJ</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -252,7 +212,7 @@
           <mh:ExternalId>snapshot01_2_1</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_ARCH_MTL.MTL</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_VER_MTL.MTL</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -272,7 +232,7 @@
           <mh:ExternalId>snapshot01_2_2</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_ARCH_TIFF_COLOR.TIFF</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_VER_COLOR_BMP.BMP</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -292,7 +252,47 @@
           <mh:ExternalId>snapshot01_3_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>qv3bz95m19_ARCH_STL.STL</mh:OriginalFilename>
+          <mh:OriginalFilename>qv3bz95m19_REF_OBJ.OBJ</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_REF_MTL.MTL</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>qv3bz95m19_REF_BMP.BMP</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -392,35 +392,35 @@
 </mets:amdSec>
   <mets:fileSec>
   <mets:fileGrp USE="Original">
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" CHECKSUM="4294a768bcc39fb440fe99fa24fbbe7e" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_OBJ.OBJ" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" CHECKSUM="4c8924f09e85f7adf81b467612aaa408" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/qv3bz95m19_ARCH_STL.STL" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-1" CHECKSUM="0b34b3ae80f60b1bbb4c1fdabb964341" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_MTL.MTL" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" CHECKSUM="40e35538f39a4c773ded57e7a8e6ea5b" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_ARCH_OBJ.OBJ" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_0/qv3bz95m19_REF_BMP.BMP" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-1" CHECKSUM="7bc619a09bc224db5c0a8afccd419845" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_ARCH_MTL.MTL" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" CHECKSUM="fd3b61bc73eaa9be19bb088a05710355" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_OBJ.OBJ" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-2" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/qv3bz95m19_ARCH_TIFF_COLOR.TIFF" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-1" CHECKSUM="c45757f7425a6d1c9edf6de1743cdaa2" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_MTL.MTL" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" CHECKSUM="fd3b61bc73eaa9be19bb088a05710355" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_VER_OBJ.OBJ" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_1/qv3bz95m19_VER_COLOR_BMP.BMP" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-1" CHECKSUM="c45757f7425a6d1c9edf6de1743cdaa2" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_VER_MTL.MTL" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" CHECKSUM="40e35538f39a4c773ded57e7a8e6ea5b" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_OBJ.OBJ" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/qv3bz95m19_VER_COLOR_BMP.BMP" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-1" CHECKSUM="7bc619a09bc224db5c0a8afccd419845" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_MTL.MTL" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" CHECKSUM="4294a768bcc39fb440fe99fa24fbbe7e" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/qv3bz95m19_REF_OBJ.OBJ" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-2" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_2/qv3bz95m19_ARCH_TIFF_COLOR.TIFF" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-1" CHECKSUM="0b34b3ae80f60b1bbb4c1fdabb964341" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/qv3bz95m19_REF_MTL.MTL" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" CHECKSUM="4c8924f09e85f7adf81b467612aaa408" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_3/qv3bz95m19_ARCH_STL.STL" LOCTYPE="URL" />
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-2" CHECKSUM="288e32acc1488a69f47e9196fb7329ff" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/qv3bz95m19_REF_BMP.BMP" LOCTYPE="URL" />
     </mets:file>
 
     <mets:file ID="FILEID-METS" USE="Disk">
@@ -438,16 +438,6 @@
     <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-0">
       <mets:div TYPE="Representation" LABEL="Original">
         <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" />
-      </mets:div>
-    </mets:div>
-    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-1">
-      <mets:div TYPE="Representation" LABEL="Original">
-        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-1" />
-      </mets:div>
-    </mets:div>
-    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-2">
-      <mets:div TYPE="Representation" LABEL="Original">
-        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-2" />
       </mets:div>
     </mets:div>
     <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-0">
@@ -483,6 +473,16 @@
     <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-0">
       <mets:div TYPE="Representation" LABEL="Original">
         <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-1">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-1" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-2">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-2" />
       </mets:div>
     </mets:div>
   </mets:div>

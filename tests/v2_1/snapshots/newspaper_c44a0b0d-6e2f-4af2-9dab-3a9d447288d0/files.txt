@@ -1,0 +1,7 @@
+mets.xml
+representation_0/18950101_0001.tiff
+representation_0/18950101_0002.tiff
+representation_0/18950101_0003.tiff
+representation_1/18950101_0001.xml
+representation_1/18950101_0002.xml
+representation_1/18950101_0003.xml

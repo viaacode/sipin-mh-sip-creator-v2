@@ -28,7 +28,6 @@
           <type_viaa>film</type_viaa>
           <image_sound>image</image_sound>
           <film_base>acetate</film_base>
-          <dc_description_cast>Dummy privéarchief - </dc_description_cast>
           <subtitles>No</subtitles>
           <format_version>8mmfilm</format_version>
           <carrier_barcode>AFLM_FEL_001392</carrier_barcode>
@@ -110,7 +109,7 @@
           <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>master_dummy.mkv</mh:OriginalFilename>
+          <mh:OriginalFilename>dummy.pdf</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -150,7 +149,7 @@
           <mh:ExternalId>snapshot01_2_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>dummy.pdf</mh:OriginalFilename>
+          <mh:OriginalFilename>mezzanine_dummy.mov</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -170,7 +169,7 @@
           <mh:ExternalId>snapshot01_3_0</mh:ExternalId>
         </mhs:Administrative>
         <mhs:Descriptive>
-          <mh:OriginalFilename>mezzanine_dummy.mov</mh:OriginalFilename>
+          <mh:OriginalFilename>master_dummy.mkv</mh:OriginalFilename>
         </mhs:Descriptive>
         <mhs:Dynamic>
           <PID>snapshot01</PID>
@@ -431,17 +430,17 @@
 </mets:amdSec>
   <mets:fileSec>
   <mets:fileGrp USE="Original">
-    <mets:file ID="FILEID-FILM-REPRESENTATION-0-0" CHECKSUM="a427d6f9dcf9d4db5145dc159fef7727" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_0/master_dummy.mkv" LOCTYPE="URL" />
+    <mets:file ID="FILEID-FILM-REPRESENTATION-0-0" CHECKSUM="b0dfa6f04e6056ecd953a2ad127820e3" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/dummy.pdf" LOCTYPE="URL" />
     </mets:file>
     <mets:file ID="FILEID-FILM-REPRESENTATION-1-0" CHECKSUM="b14d633a01600edabc450a0d0ae4390d" CHECKSUMTYPE="MD5" USE="Disk">
       <mets:FLocat xlink:href="representation_1/dummy.jpg" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-FILM-REPRESENTATION-2-0" CHECKSUM="b0dfa6f04e6056ecd953a2ad127820e3" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_2/dummy.pdf" LOCTYPE="URL" />
+    <mets:file ID="FILEID-FILM-REPRESENTATION-2-0" CHECKSUM="04c2f9a43c2aa4d6f6975903bad69a67" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/mezzanine_dummy.mov" LOCTYPE="URL" />
     </mets:file>
-    <mets:file ID="FILEID-FILM-REPRESENTATION-3-0" CHECKSUM="04c2f9a43c2aa4d6f6975903bad69a67" CHECKSUMTYPE="MD5" USE="Disk">
-      <mets:FLocat xlink:href="representation_3/mezzanine_dummy.mov" LOCTYPE="URL" />
+    <mets:file ID="FILEID-FILM-REPRESENTATION-3-0" CHECKSUM="a427d6f9dcf9d4db5145dc159fef7727" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/master_dummy.mkv" LOCTYPE="URL" />
     </mets:file>
 
     <mets:file ID="FILEID-METS" USE="Disk">
