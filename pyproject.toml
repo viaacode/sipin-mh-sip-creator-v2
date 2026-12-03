@@ -1,6 +1,6 @@
 [project]
 name = "sipin-mh-sip-creator-v2"
-version = "0.2.5"
+version = "0.3.0"
 description = "Service that creates a Mediahaven SIP."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -11,6 +11,7 @@ dependencies = [
     "SIP.py==0.1.0",
     "requests==2.32.4",
     "jinja2==3.1.6",
+    "pydantic==2.11.7",
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -25,9 +26,35 @@ dev = [
     "testcontainers==4.10.0",
 ]
 
+[dependency-groups]
+# uv installs this group by default. The transformator is not published, so it
+# comes from the pinned submodule; pip users install it by hand.
+dev = [
+    "sipin-mh-sip-creator-v2[dev]",
+    "sipin-meemoo-sip-2-transformator",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+allow-insecure-host = ["do-prd-mvn-01.do.viaa.be"]
+
+[tool.uv.sources]
+sipin-meemoo-sip-2-transformator = { path = "tests/transformator", editable = true }
+
+[[tool.uv.index]]
+name = "meemoo"
+url = "http://do-prd-mvn-01.do.viaa.be:8081/repository/pypi-all/simple"
+
 [tool.pytest.ini_options]
 minversion = "6.0"
 addopts = "-v --ignore=tests/transformator"
+pythonpath = ["src"]
 
 [[tool.mypy.overrides]]
 module = ["untyped_package.*"]

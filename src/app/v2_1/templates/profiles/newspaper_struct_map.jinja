@@ -1,0 +1,27 @@
+<mets:structMap>
+  <mets:div TYPE="Newspaper" DMDID="DMDID-NEWSPAPER" {% if amdid != '' %}ADMID="{{ amdid }}"{% endif %}>
+    <mets:div TYPE="Media" DMDID="DMDID-NEWSPAPER-METS">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-METS" />
+      </mets:div>
+    </mets:div>
+    {%- for page in pages %}
+    <mets:div TYPE="NewspaperPage" DMDID="{{ page.dmd_id }}" ORDER="{{ page.order }}">
+      {%- for file in page.files %}
+      <mets:div TYPE="Media" DMDID="{{ file.dmd_id }}">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="{{ file.id }}" />
+        </mets:div>
+      </mets:div>
+      {%- endfor %}
+    </mets:div>
+    {%- endfor %}
+    {%- for file in files if file.page is none %}
+    <mets:div TYPE="Media" DMDID="{{ file.dmd_id }}">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="{{ file.id }}" />
+      </mets:div>
+    </mets:div>
+    {%- endfor %}
+  </mets:div>
+</mets:structMap>

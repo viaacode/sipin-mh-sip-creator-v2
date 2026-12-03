@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:premis="http://www.loc.gov/premis/v3"
+  xmlns:revtmd="http://nwtssite.nwts.nara/schema/" xmlns:viaa="http://viaa.be"
+  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd
+                      http://nwtssite.nwts.nara/schema/ http://www.archives.gov/preservation/products/reVTMD.xsd
+                      info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/premis.xsd">
+  
+  <mets:metsHdr CREATEDATE="2025-01-01T12:00:00">
+  <mets:agent ROLE="CUSTODIAN" TYPE="ORGANIZATION">
+    <mets:name>meemoo</mets:name>
+  </mets:agent>
+</mets:metsHdr>
+  <mets:dmdSec ID="DMDID-MATERIAL-ARTWORK" CREATED="2025-01-01T12:00:00" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Bewening van Christus</mh:Title>
+          <mh:Description>Rond 1629 geschilderd voor het hoogaltaar van de Begijnhofkerk
+    te Antwerpen. Een tweede exemplaar wordt bewaard te Madrid (Prado); schetsen te Leningrad
+    (Hermitage) een kleinere herhaling te Hagley (Lord Littleton) een tekening in Atger Museum te
+    Montpellier en een grisaille studie tenslotte bevond zich in 1776 in de veiling Randon de
+    Boisset. Het schilderij werd gegraveerd door Paul Pontius en Andreas van Rymsdyck.</mh:Description>        
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>Bewening van Christus</dc_title>
+          <dc_description>Rond 1629 geschilderd voor het hoogaltaar van de Begijnhofkerk
+    te Antwerpen. Een tweede exemplaar wordt bewaard te Madrid (Prado); schetsen te Leningrad
+    (Hermitage) een kleinere herhaling te Hagley (Lord Littleton) een tekening in Atger Museum te
+    Montpellier en een grisaille studie tenslotte bevond zich in 1776 in de veiling Randon de
+    Boisset. Het schilderij werd gegraveerd door Paul Pontius en Andreas van Rymsdyck.</dc_description>
+          <dcterms_created>1628/1629</dcterms_created>
+          <dc_subjects>
+            <Trefwoord>topstukken</Trefwoord>
+            <Trefwoord>religie</Trefwoord>
+            <Trefwoord>Christus</Trefwoord>
+          </dc_subjects>
+          <dc_identifier_localids>
+            <Topstuk_ID>213</Topstuk_ID>
+            <Inventarisnummer>IB00.008</Inventarisnummer>
+          </dc_identifier_localids>
+          <dc_titles>
+            <alternatief></alternatief>
+            <aflevering>...</aflevering>
+            <archief>...</archief>
+            <serie>...</serie>
+            <seizoen>...</seizoen>
+          </dc_titles>
+          <dc_creators>
+            <Auteur>Anthony van Dyck</Auteur>
+          </dc_creators>
+          <artmedium>olieverf op doek</artmedium>
+          <artform>schilderij</artform>
+          <dc_rights_licenses>
+            <multiselect>VIAA-ONDERWIJS</multiselect>
+            <multiselect>VIAA-ONDERZOEK</multiselect>
+            <multiselect>VIAA-INTRA_CP-CONTENT</multiselect>
+            <multiselect>VIAA-INTRA_CP-METADATA-ALL</multiselect>
+            <multiselect>VIAA-PUBLIEK-METADATA-LTD</multiselect>
+            <multiselect>BEZOEKERTOOL-CONTENT</multiselect>
+            <multiselect>BEZOEKERTOOL-METADATA-ALL</multiselect>
+          </dc_rights_licenses>
+          <dimensions>
+            <width_in_mm>2250</width_in_mm>
+            <height_in_mm>3030</height_in_mm>
+          </dimensions>
+          <digitization_date>2022-06-15</digitization_date>
+          <digitization_time>00:00:00</digitization_time>
+          <digitization_outcome>y</digitization_outcome>
+          <ContentCategory>Photographs – Digital</ContentCategory>
+          <dc_title>Bewening van Christus</dc_title>
+          <PID>snapshot01</PID>
+          <CP>meemoo</CP>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+          <sp_id>OR-m30wc4t</sp_id>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-METS" CREATED="2023-11-20T21:44:28" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_mets</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>snapshot01_mets</mh:Title>
+        </mhs:Descriptive>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_overzichtsopname_metlijst_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_overzichtsopname_zonderlijst_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_2_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_stitch_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname1_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname2_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname3_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-3">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_3</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname4_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-4">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_4</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname5_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-5">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_5</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname6_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-6">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_6</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname7_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-7">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_7</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname8_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-8">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_3_8</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_deelopname9_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-4-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_4_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>7m03z1634f_target_tiff.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-w66976m</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+  <mets:amdSec ID="EVENTS">
+  <mets:digiprovMD ID="PREMIS-ID-uuid-187DA428-6BA1-4EB7-B786-CD4AF85A02B1">
+    <mets:mdWrap MDTYPE="PREMIS:EVENT">
+      <mets:xmlData>
+        <premis:event>
+          <premis:eventIdentifier>
+             <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
+             <premis:eventIdentifierValue>uuid-187DA428-6BA1-4EB7-B786-CD4AF85A02B1</premis:eventIdentifierValue>
+          </premis:eventIdentifier>
+          <premis:eventType>digitization</premis:eventType>
+          <premis:eventDateTime>2022-06-15T00:00:00Z</premis:eventDateTime>
+          <premis:eventOutcomeInformation>
+            <premis:eventOutcome>success</premis:eventOutcome>
+          </premis:eventOutcomeInformation>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Implementer name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>Cedric Verhelst</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>implementer</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-187DA428-6BA1-4EB7-B786-CD4AF85A02B1</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-51F2C0F1-CA06-4B59-9605-54F7C91BA53F</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-8DA0F75B-1031-4F20-B26C-184B919B1A43</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-4e475706-2752-4f77-9069-1f71c0e22572</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-ddcf9e36-35ae-11ed-b866-7e92631d7d27</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+        </premis:event>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+</mets:amdSec>
+  <mets:fileSec>
+  <mets:fileGrp USE="Original">
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" CHECKSUM="73b7d2c4fd0f8601ed7a70b36b192f16" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/7m03z1634f_overzichtsopname_metlijst_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" CHECKSUM="63e766c9d74e7ced4f3bc742d37fb24d" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/7m03z1634f_overzichtsopname_zonderlijst_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" CHECKSUM="17b76a46b6f9de80143aec26e9af5454" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/7m03z1634f_stitch_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" CHECKSUM="bd388203a764fc7092568d8c7bb0d654" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname1_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-1" CHECKSUM="100059b0cc3df5e6fd309d50f60133ca" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname2_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-2" CHECKSUM="42c00b0070ad981461a1a4182eb5f091" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname3_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-3" CHECKSUM="f762d8b8c7093bbae0cb8f3bd250155f" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname4_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-4" CHECKSUM="0a3adc808577eb76d6a21fb294c348ec" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname5_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-5" CHECKSUM="07f974bc0a8b58f0863e1d41b071dbf6" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname6_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-6" CHECKSUM="83c54cf16821f25201190659dc21319c" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname7_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-7" CHECKSUM="f414338a80686ab16604ebcc41247145" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname8_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-8" CHECKSUM="0881684a92f4317811447fc7fc5f992f" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_3/7m03z1634f_deelopname9_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-4-0" CHECKSUM="516255bf4553dc6530be6a9a4f7c4515" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_4/7m03z1634f_target_tiff.tiff" LOCTYPE="URL" />
+    </mets:file>
+
+    <mets:file ID="FILEID-METS" USE="Disk">
+      <mets:FLocat xlink:href="mets.xml" LOCTYPE="URL" />
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+    <mets:structMap>
+  <mets:div TYPE="MaterialArtwork" DMDID="DMDID-MATERIAL-ARTWORK" ADMID="PREMIS-ID-uuid-187DA428-6BA1-4EB7-B786-CD4AF85A02B1">
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-METS">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-METS" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-0-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-0-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-1-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-1-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-2-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-2-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-0" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-1">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-1" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-2">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-2" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-3">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-3" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-4">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-4" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-5">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-5" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-6">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-6" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-7">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-7" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-3-8">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-3-8" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-MATERIAL-ARTWORK-REPRESENTATION-4-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-MATERIAL-ARTWORK-REPRESENTATION-4-0" />
+      </mets:div>
+    </mets:div>
+  </mets:div>
+</mets:structMap>
+</mets:mets>

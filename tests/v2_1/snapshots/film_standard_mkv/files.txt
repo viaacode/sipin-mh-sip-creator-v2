@@ -1,0 +1,5 @@
+mets.xml
+representation_0/dummy.pdf
+representation_1/dummy.jpg
+representation_2/mezzanine_dummy.mov
+representation_3/master_dummy.mkv

@@ -3,21 +3,44 @@ from pathlib import Path
 from typing import Literal
 from typing import Any
 import shutil
-import zipfile
 
 from jinja2 import Environment, FileSystemLoader
 
 import sippy
 
+from app.mediahaven_sip import MediahavenSip
+from app.profile_url import parse_profile_url
 from app.v2_1.langstrings import get_nl_string
 
 from . import profiles
+from .pages import get_page_orders
+
+
+def get_target_mh_entity_record_type(sip: sippy.SIP) -> str:
+    """
+    Mapping of the SIP profile to the mediahaven classification and record type
+    """
+    if sip.entity.type == sippy.EntityClass.video:
+        return "basic"
+    profile, _ = parse_profile_url(sip)
+    if profile == "bibliographic":
+        return get_bibliographic_record_type(sip)
+    return profile
+
+
+def get_bibliographic_record_type(sip: sippy.SIP) -> str:
+    """
+    Mapping between the class of the IE and the MediaHaven record type.
+    """
+    if sip.entity.type == sippy.EntityClass.newspaper_edition:
+        return "newspaper"
+    raise ValueError(
+        f"No MediaHaven record type for a bibliographic SIP of type '{sip.entity.type}'"
+    )
 
 
 def create_mh_sidecar_data(sip: sippy.SIP) -> dict:
-    splitted = sip.profile.split("/")
-    profile = splitted[-1]
-    version = splitted[-2]
+    profile, version = parse_profile_url(sip)
 
     match profile:
         case "material-artwork":
@@ -26,6 +49,8 @@ def create_mh_sidecar_data(sip: sippy.SIP) -> dict:
             profile_module = profiles.film
         case "basic":
             profile_module = profiles.basic
+        case "bibliographic":
+            profile_module = profiles.bibliographic
         case _:
             raise ValueError(f"Unsupported profile '{profile}' for version '{version}'")
 
@@ -54,7 +79,13 @@ def create_mh_mets_data(
     Create the data needed to render a METS XML file.
     """
 
-    profile = str(sip.profile).split("/")[-1]
+    # File IDs, collateral rules and the sidecar mapping follow the SIP profile;
+    # the IE's DMD section and struct map follow the MediaHaven record type.
+    sip_profile, _ = parse_profile_url(sip)
+    entity_record_type = get_target_mh_entity_record_type(sip)
+
+    # A newspaper's files are grouped per page
+    page_orders = get_page_orders(sip) if entity_record_type == "newspaper" else {}
 
     files = []
 
@@ -79,14 +110,14 @@ def create_mh_mets_data(
             file_name = file_path.name
 
             archive_location = (
-                "Disk" if is_collateral(profile, file) else essence_archive_location
+                "Disk" if is_collateral(sip_profile, file) else essence_archive_location
             )
 
             files.append(
                 {
                     #
                     # file section
-                    "id": f"FILEID-{profile.upper()}-REPRESENTATION-{rep_idx}-{file_idx}",
+                    "id": f"FILEID-{sip_profile.upper()}-REPRESENTATION-{rep_idx}-{file_idx}",
                     "original_name": file_name,
                     "checksum": file.fixity.value,
                     "archive_location": archive_location,
@@ -94,31 +125,33 @@ def create_mh_mets_data(
                     "href": f"representation_{rep_idx}/{file_name}",
                     #
                     # file DMD section
-                    "dmd_id": f"DMDID-{profile.upper()}-REPRESENTATION-{rep_idx}-{file_idx}",
+                    "dmd_id": f"DMDID-{sip_profile.upper()}-REPRESENTATION-{rep_idx}-{file_idx}",
                     "external_id": f"{pid}_{rep_idx}_{file_idx}",
                     "pid": pid,
                     "cp_id": sip.entity.maintainer.identifier,
                     "sp_name": "sipin",
+                    #
+                    # struct map
+                    "page": page_orders.get(file_path.resolve()),
                 }
             )
 
-    sidecar = create_mh_sidecar_data(sip)
+    dc_title = get_nl_string(sip.entity.name)
+    pages = get_pages(files, pid, dc_title)
 
-    # A meemoo VIDEO SIP with profile "film"
-    # should receive the "Basic" record type in mediahaven
-    if sip.entity.type == sippy.EntityClass.video:
-        profile = "basic"
+    sidecar = create_mh_sidecar_data(sip)
 
     events = [transform_event(event) for event in sip.events]
 
     return {
         "mh_sidecar_version": mh_sidecar_version,
         "createdate": datetime.now().isoformat(),
-        "profile": profile,
+        "entity_record_type": entity_record_type,
         "pid": pid,
         "files": files,
+        "pages": pages,
         "ie": sip.entity,
-        "dc_title": get_nl_string(sip.entity.name),
+        "dc_title": dc_title,
         "cp": get_nl_string(sip.entity.maintainer.pref_label),
         "cp_id": sip.entity.maintainer.identifier,
         "sp_name": "sipin",
@@ -128,6 +161,24 @@ def create_mh_mets_data(
         "mets_archive_location": essence_archive_location,
         "sidecar": sidecar,
     }
+
+
+def get_pages(files: list[dict[str, Any]], pid: str, title: str) -> list[dict]:
+    """
+    The NewspaperPage records, in page order, each with the files of that page.
+    A page's external ID is the PID concatenated with the page number.
+    """
+    orders = sorted({file["page"] for file in files if file["page"] is not None})
+    return [
+        {
+            "order": order,
+            "dmd_id": f"DMDID-NEWSPAPER-PAGE-{order}",
+            "external_id": f"{pid}_{order:04d}",
+            "title": f"{title} - Pagina {order}",
+            "files": [file for file in files if file["page"] == order],
+        }
+        for order in orders
+    ]
 
 
 def is_collateral(profile: str, file: sippy.File) -> bool:
@@ -148,7 +199,10 @@ def is_collateral(profile: str, file: sippy.File) -> bool:
 
 def write_mediahaven_sip(
     sip: sippy.SIP, config: dict[str, Any], pid: str
-) -> tuple[Path, str]:
+) -> MediahavenSip:
+    """
+    Write the MediaHaven SIP as a folder: the METS file plus a copy of every file.
+    """
     mh_sidecar_version = config["mh_sidecar_version"]
     aip_folder = config["aip_folder"]
     essence_archive_location = determine_archive_location(sip, config)
@@ -170,16 +224,11 @@ def write_mediahaven_sip(
         dest_href.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(file["source_href"], dest_href)
 
-    with zipfile.ZipFile(mh_sip_path.with_suffix(".zip"), "w") as zf:
-        for path in mh_sip_path.rglob("*"):
-            zf.write(path, arcname=path.relative_to(mh_sip_path))
-
-    # Cleanup is default, but for testing it is usefull disable it
-    should_cleanup = config.get("cleanup_sip", True)
-    if should_cleanup:
-        shutil.rmtree(mh_sip_path)
-
-    return mh_sip_path, mets_xml
+    return MediahavenSip(
+        path=mh_sip_path,
+        mets_xml=mets_xml,
+        entity_record_type=mets_data["entity_record_type"],
+    )
 
 
 def determine_archive_location(

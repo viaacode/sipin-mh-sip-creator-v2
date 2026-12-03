@@ -1,0 +1,428 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:premis="http://www.loc.gov/premis/v3"
+  xmlns:revtmd="http://nwtssite.nwts.nara/schema/" xmlns:viaa="http://viaa.be"
+  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd
+                      http://nwtssite.nwts.nara/schema/ http://www.archives.gov/preservation/products/reVTMD.xsd
+                      info:lc/xmlns/premis-v2 http://www.loc.gov/standards/premis/premis.xsd">
+  
+  <mets:metsHdr CREATEDATE="2025-01-01T12:00:00">
+  <mets:agent ROLE="CUSTODIAN" TYPE="ORGANIZATION">
+    <mets:name>meemoo</mets:name>
+  </mets:agent>
+</mets:metsHdr>
+  <mets:dmdSec ID="DMDID-NEWSPAPER" CREATED="2025-01-01T12:00:00" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Le Chat Blanc</mh:Title>        
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <text_type>Printed</text_type>
+          <type_viaa>paper</type_viaa>
+          <dc_title>Le Chat Blanc</dc_title>
+          <dcterms_created>2022-07-02</dcterms_created>
+          <dcterms_issued>XXXX-XX-XX</dcterms_issued>
+          <dc_subjects>
+            <Trefwoord>katten</Trefwoord>
+          </dc_subjects>
+          <dc_identifier_localid>CHATBLANC_2022_002</dc_identifier_localid>
+          <dc_identifier_localids>
+            <abraham_id>c:bnc:99999</abraham_id>
+          </dc_identifier_localids>
+          <dc_types>
+            <multiselect>krant</multiselect>
+            <multiselect>amateurkrant</multiselect>
+          </dc_types>
+          <dc_coverages>
+            <ruimte>Gent, België</ruimte>
+          </dc_coverages>
+          <dc_rights_licenses>
+            <multiselect>VIAA-PUBLIEK-METADATA-LTD</multiselect>
+          </dc_rights_licenses>
+          <ContentCategory>Textual works – Print</ContentCategory>
+          <dc_title>Le Chat Blanc</dc_title>
+          <PID>snapshot01</PID>
+          <CP>Flemish Cat Museum</CP>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+          <sp_id>OR-m30wc4t</sp_id>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-NEWSPAPER-METS" CREATED="2023-11-20T21:44:28" STATUS="original">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/"
+        xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_mets</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>snapshot01_mets</mh:Title>
+        </mhs:Descriptive>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0001.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0002.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0003.tiff</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0001.xml</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_1</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0002.xml</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_1_2</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101_0003.xml</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-2-0">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_2_0</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:OriginalFilename>18950101.pdf</mh:OriginalFilename>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-NEWSPAPER-PAGE-1">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0001</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Le Chat Blanc - Pagina 1</mh:Title>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>Le Chat Blanc - Pagina 1</dc_title>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-NEWSPAPER-PAGE-2">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0002</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Le Chat Blanc - Pagina 2</mh:Title>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>Le Chat Blanc - Pagina 2</dc_title>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+<mets:dmdSec ID="DMDID-NEWSPAPER-PAGE-3">
+  <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="mhs:Sidecar">
+    <mets:xmlData>
+      <mhs:Sidecar xmlns:mh="https://zeticon.mediahaven.com/metadata/25.1/mh/"
+        xmlns:mhs="https://zeticon.mediahaven.com/metadata/25.1/mhs/" version="25.1">
+        <mhs:Administrative>
+          <mh:ExternalId>snapshot01_0003</mh:ExternalId>
+        </mhs:Administrative>
+        <mhs:Descriptive>
+          <mh:Title>Le Chat Blanc - Pagina 3</mh:Title>
+        </mhs:Descriptive>
+        <mhs:Dynamic>
+          <dc_title>Le Chat Blanc - Pagina 3</dc_title>
+          <PID>snapshot01</PID>
+          <CP_id>OR-m30wc4t</CP_id>
+          <sp_name>sipin</sp_name>
+        </mhs:Dynamic>
+      </mhs:Sidecar>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+  <mets:amdSec ID="EVENTS">
+  <mets:digiprovMD ID="PREMIS-ID-uuid-34ae79f8-a8e7-4768-a269-4d6d895662d6">
+    <mets:mdWrap MDTYPE="PREMIS:EVENT">
+      <mets:xmlData>
+        <premis:event>
+          <premis:eventIdentifier>
+             <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
+             <premis:eventIdentifierValue>uuid-34ae79f8-a8e7-4768-a269-4d6d895662d6</premis:eventIdentifierValue>
+          </premis:eventIdentifier>
+          <premis:eventType>transcription</premis:eventType>
+          <premis:eventDateTime>2022-02-16T10:01:15.014+02:00</premis:eventDateTime>
+          <premis:eventDetailInformation>
+             <premis:eventDetail>Generate ALTO XML from TIFF via OCR</premis:eventDetail>
+          </premis:eventDetailInformation>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Implementer name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>Some organization</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>implementer</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-1fca6190-a4bd-4773-8529-272b9e7d536a</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-d8fd6dde-53a5-4614-823c-32f64588efe6</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>source</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+        </premis:event>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+  <mets:digiprovMD ID="PREMIS-ID-uuid-16a5c827-e513-4ec5-ad75-f75c7b9bde1f">
+    <mets:mdWrap MDTYPE="PREMIS:EVENT">
+      <mets:xmlData>
+        <premis:event>
+          <premis:eventIdentifier>
+             <premis:eventIdentifierType>UUID</premis:eventIdentifierType>
+             <premis:eventIdentifierValue>uuid-16a5c827-e513-4ec5-ad75-f75c7b9bde1f</premis:eventIdentifierValue>
+          </premis:eventIdentifier>
+          <premis:eventType>creation</premis:eventType>
+          <premis:eventDateTime>2022-02-16T10:01:15.014+02:00</premis:eventDateTime>
+          <premis:eventDetailInformation>
+             <premis:eventDetail>Generate PDF from ALTO XML and TIFF</premis:eventDetail>
+          </premis:eventDetailInformation>
+          <premis:linkingAgentIdentifier>
+            <premis:linkingAgentIdentifierType>Implementer name</premis:linkingAgentIdentifierType>
+            <premis:linkingAgentIdentifierValue>Some organization</premis:linkingAgentIdentifierValue>
+            <premis:linkingAgentRole>implementer</premis:linkingAgentRole>
+          </premis:linkingAgentIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-3d371b39-90af-4655-91e9-d93c55f25da1</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>outcome</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-d8fd6dde-53a5-4614-823c-32f64588efe6</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>source</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+          <premis:linkingObjectIdentifier>
+            <premis:linkingObjectIdentifierType>UUID</premis:linkingObjectIdentifierType>
+            <premis:linkingObjectIdentifierValue>uuid-1fca6190-a4bd-4773-8529-272b9e7d536a</premis:linkingObjectIdentifierValue>
+            <premis:linkingObjectRole>source</premis:linkingObjectRole>
+          </premis:linkingObjectIdentifier>
+        </premis:event>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+</mets:amdSec>
+  <mets:fileSec>
+  <mets:fileGrp USE="Original">
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-0" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/18950101_0001.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-1" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/18950101_0002.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-2" CHECKSUM="cdc7a99a7a6f1fb97c09cb608f116050" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_0/18950101_0003.tiff" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-0" CHECKSUM="dc830f35abcb2b10c2ef05821daa2622" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/18950101_0001.xml" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-1" CHECKSUM="33efbcfe0d6350733cbab49aa7495095" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/18950101_0002.xml" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-2" CHECKSUM="3aac995d8de8f24a61266b7dedd4eace" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_1/18950101_0003.xml" LOCTYPE="URL" />
+    </mets:file>
+    <mets:file ID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-2-0" CHECKSUM="178e2a3f3a713d9940dc69099aa0b7b1" CHECKSUMTYPE="MD5" USE="Disk">
+      <mets:FLocat xlink:href="representation_2/18950101.pdf" LOCTYPE="URL" />
+    </mets:file>
+
+    <mets:file ID="FILEID-METS" USE="Disk">
+      <mets:FLocat xlink:href="mets.xml" LOCTYPE="URL" />
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+    <mets:structMap>
+  <mets:div TYPE="Newspaper" DMDID="DMDID-NEWSPAPER" ADMID="PREMIS-ID-uuid-34ae79f8-a8e7-4768-a269-4d6d895662d6 PREMIS-ID-uuid-16a5c827-e513-4ec5-ad75-f75c7b9bde1f">
+    <mets:div TYPE="Media" DMDID="DMDID-NEWSPAPER-METS">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-METS" />
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="NewspaperPage" DMDID="DMDID-NEWSPAPER-PAGE-1" ORDER="1">
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-0">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-0" />
+        </mets:div>
+      </mets:div>
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-0">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-0" />
+        </mets:div>
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="NewspaperPage" DMDID="DMDID-NEWSPAPER-PAGE-2" ORDER="2">
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-1">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-1" />
+        </mets:div>
+      </mets:div>
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-1">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-1" />
+        </mets:div>
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="NewspaperPage" DMDID="DMDID-NEWSPAPER-PAGE-3" ORDER="3">
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-0-2">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-0-2" />
+        </mets:div>
+      </mets:div>
+      <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-1-2">
+        <mets:div TYPE="Representation" LABEL="Original">
+          <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-1-2" />
+        </mets:div>
+      </mets:div>
+    </mets:div>
+    <mets:div TYPE="Media" DMDID="DMDID-BIBLIOGRAPHIC-REPRESENTATION-2-0">
+      <mets:div TYPE="Representation" LABEL="Original">
+        <mets:fptr FILEID="FILEID-BIBLIOGRAPHIC-REPRESENTATION-2-0" />
+      </mets:div>
+    </mets:div>
+  </mets:div>
+</mets:structMap>
+</mets:mets>
